@@ -1,0 +1,41 @@
+/* Chat page styling */
+.chat-page {
+    padding: 2rem;
+    background-color: #1e1e2f; /* dark background matching theme */
+    color: #f0f0f0;          /* light text */
+    min-height: calc(100vh - 4rem);
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-page h2 {
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+#chat-input {
+    background-color: #2d2d44;
+    color: #ffffff;
+    border: 1px solid #44475a;
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+
+#chat-submit {
+    background-color: #5e81ac;
+    border: none;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+#chat-output,
+#sentiment-output {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background-color: #2d2d44;
+    border-radius: 4px;
+    min-height: 5rem;
+}
